@@ -1,0 +1,19 @@
+.hero-section {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+  position: relative;
+}
+
+/* Decorative background shapes */
+.hero-section::before {
+  content: "";
+  background: #ffedc1;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  z-index: 0;
+  opacity: 0.5;
+}
